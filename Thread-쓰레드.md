@@ -24,7 +24,7 @@
 
 - critical section에 대한 동기화( 일종의 순차적 수행)를 구현하지 않으면 오류가 발생할 수 있음
 
-<img src = "https://gitlab.com/easyspubjava/javacoursework/-/raw/master/Chapter6/6-20/img/critical.PNG"
+<img src = "https://gitlab.com/easyspubjava/javacoursework/-/raw/master/Chapter6/6-20/img/critical.PNG">
 
 
 ## 자바 Thread 만들기
